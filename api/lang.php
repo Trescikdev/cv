@@ -56,7 +56,9 @@ $translations = [
         'flexibility'=> 'Flexibility',
         'team-oriented'=> 'Team Player',
         'professionality'=> 'Professionality',
-        'internship' => 'Internship'
+        'internship' => 'Internship',
+        'more_info_continental' => 'I am working as an intern on various projects in Continentals\' technology center. Mostly programming or testing and code review. Learned how to use github and other systems on an actual working scale. I used our own internal programming language as well as MATLAB and a bit of python. I experienced working in a team and effective communication whilst working here. The product development department, which I am a part of has given me many valuable lessons.'
+
     ],
     'sk' => [
         'title' => 'Samuel Šútora CV',
@@ -98,7 +100,8 @@ $translations = [
         'flexibility'=> 'Flexibilita',
         'team-oriented'=> 'Tímovosť',
         'professionality'=> 'Profesionalita',
-        'internship' => 'Stáž'
+        'internship' => 'Stáž',
+        'more_info_continental' => 'Ako stážista pracujem na rôznych projektoch v technologickom centre spoločnosti Continental. Venujem sa najmä programovaniu, testovaniu a revízii kódu. Naučil som sa používať GitHub a ďalšie systémy v reálnom pracovnom prostredí. Pracoval som s naším interným programovacím jazykom, ako aj s MATLABom a trochu s Pythonom. Počas pôsobenia tu som získal skúsenosti s tímovou prácou a efektívnou komunikáciou. Oddelenie vývoja produktov, ktorého som súčasťou, mi dalo mnoho cenných ponaučení.'
         ]
 ];
 

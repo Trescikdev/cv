@@ -109,7 +109,7 @@
 
                             <div class="collapse" id="detailsWebAdmin">
                                 <div class="mt-2 text-muted small p-2 bg-light rounded">
-                                    <?php echo $texts['more_info_webadmin']; ?>
+                                    <?php echo $texts['more_info_continental']; ?>
                                 </div>
                             </div>
                         </div>
