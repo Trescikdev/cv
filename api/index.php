@@ -96,7 +96,7 @@
                                         <h5 class="mb-0 fw-bold"><?php echo $texts['internship'] ?></h5>
                                         <div class="text-primary mb-0 green">Continental Tires Slovakia s.r.o</div>
                                     </div>
-                                    <button class="btn btn-link p-0 ms-3 text-decoration-none collapse-toggle collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#detailsWebAdmin">
+                                    <button class="btn btn-link p-0 ms-3 text-decoration-none collapse-toggle collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#detailsContinental">
                                         <i class="bi bi-plus-circle-fill text-primary toggle-icon" style="font-size: 1.2rem;"></i>
                                     </button>
                                 </div>
@@ -107,7 +107,7 @@
                                 <li>MATLAB/Python</li>
                             </ul>
 
-                            <div class="collapse" id="detailsWebAdmin">
+                            <div class="collapse" id="detailsContinental">
                                 <div class="mt-2 text-muted small p-2 bg-light rounded">
                                     <?php echo $texts['more_info_continental']; ?>
                                 </div>
